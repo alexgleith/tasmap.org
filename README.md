@@ -1,3 +1,12 @@
+# tasmap.org (Legacy 2016 Repo — Moved & Archived)
+
+This original repository has been superseded and moved to **[auspatious/tasmap.org](https://github.com/auspatious/tasmap.org)** and is now archived.
+
+- **New repository:** https://github.com/auspatious/tasmap.org
+- **Live site:** https://tasmap.org
+
+---
+
 ## What have we here?
 
 This is a simple, fast, lightweight mapping system. It harvests available datasets from Tasmanian State and Local Government authorities and provides basic viewing and information retrieval.
